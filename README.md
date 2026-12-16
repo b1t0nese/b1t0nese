@@ -1,23 +1,52 @@
-<img src="http://raw.githubusercontent.com/b1t0nese/b1t0nese/refs/heads/output/github-snake-dark.svg" alt="Snake animation"/>
-
-###
-
 <div align="center">
+  <img src="./assets/banner.svg" alt="she1kah" width="100%" />
 
-  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) **|** ![Mac OS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=macos&logoColor=F0F0F0) ![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)  
-  ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+  <br/>
 
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=680&height=42&lines=AI+Agents+%C2%B7+LLM+Tooling+%C2%B7+Automation;Building+Cross-AI+Shells%2C+Bots+%26+Data+Pipelines;Python+%C2%B7+Rust+%C2%B7+Electron+%2B+React;I+write+anything." alt="Typing" />
 </div>
 
-###
+<br/>
 
 <div align="center">
+  <img src="./assets/terminal.svg" alt="About she1kah" width="100%" />
+</div>
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=b1t0nese&theme=dark)  
-![](https://github-readme-stats-fast.vercel.app/api?username=b1t0nese&theme=dark&show_icons=true&hide_border=true&count_private=true&locale=ru) 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=b1t0nese&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br/>
-![](https://streak-stats.demolab.com/?user=b1t0nese&theme=dark&hide_border=false)<br/>
+<br/>
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 🛠️ Tech Stack
 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,rust,electron,react,fastapi,qt,opencv,postgres,sqlite,docker,git,linux,apple,pycharm,vscode,visualstudio&perline=8&theme=dark" alt="Tech Stack" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/NumPy-161b22?style=for-the-badge&logo=numpy&logoColor=7dcfff" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-161b22?style=for-the-badge&logo=pandas&logoColor=bb9af7" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Selenium-161b22?style=for-the-badge&logo=selenium&logoColor=9ece6a" alt="Selenium" />
+</div>
+
+<br/>
+
+## 📈 GitHub Analytics
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=b1t0nese&show_icons=true&count_private=true&locale=ru&bg_color=0d1117&border_color=30363d&title_color=7aa2f7&icon_color=bb9af7&text_color=c9d1d9&border_radius=10" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=b1t0nese&include_all_commits=true&count_private=true&layout=compact&bg_color=0d1117&border_color=30363d&title_color=7aa2f7&text_color=c9d1d9&border_radius=10" alt="Top Languages" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com/?user=b1t0nese&background=0d1117&border=30363d&ring=7aa2f7&fire=ff9e64&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=7aa2f7&sideLabels=8b949e&dates=8b949e&border_radius=10" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/b1t0nese/b1t0nese/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/b1t0nese/b1t0nese/output/github-snake.svg" />
+    <img alt="" src="https://raw.githubusercontent.com/b1t0nese/b1t0nese/output/github-snake-dark.svg" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/footer.svg" alt="" width="100%" />
 </div>

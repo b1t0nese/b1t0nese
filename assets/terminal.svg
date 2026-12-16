@@ -1,0 +1,84 @@
+<svg width="860" height="260" viewBox="0 0 860 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="crestGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7dcfff"/>
+      <stop offset="50%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+    <linearGradient id="rustAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff9e64"/>
+      <stop offset="100%" stop-color="#f7768e"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .k { fill: #7aa2f7; font-weight: 700; }
+    .v { fill: #c9d1d9; }
+    .m { fill: #8b949e; }
+    .p { fill: #bb9af7; }
+    .c { fill: #7dcfff; }
+    .o { fill: #ff9e64; }
+    .g { fill: #9ece6a; }
+  </style>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="858" height="258" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+
+  <!-- Left geometric emblem (neofetch logo area) -->
+  <g transform="translate(36, 42)">
+    <rect x="0" y="0" width="176" height="176" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <!-- Hexagon cyber crest -->
+    <polygon points="88,24 142,55 142,117 88,148 34,117 34,55" fill="#0d1117" stroke="url(#crestGrad)" stroke-width="2.5"/>
+    <polygon points="88,36 131,61 131,111 88,136 45,111 45,61" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="88" y="96" text-anchor="middle" fill="url(#crestGrad)" font-size="34" font-weight="800" class="mono">B1</text>
+    <text x="88" y="116" text-anchor="middle" fill="#8b949e" font-size="11" class="mono">0x01 · 16y</text>
+    <!-- Corner accent dots -->
+    <circle cx="88" cy="24" r="3.5" fill="#7dcfff"/>
+    <circle cx="142" cy="55" r="3" fill="#7aa2f7"/>
+    <circle cx="142" cy="117" r="3" fill="#bb9af7"/>
+    <circle cx="88" cy="148" r="3.5" fill="url(#rustAccent)"/>
+    <circle cx="34" cy="117" r="3" fill="#bb9af7"/>
+    <circle cx="34" cy="55" r="3" fill="#7aa2f7"/>
+    <text x="88" y="166" text-anchor="middle" fill="#6e7681" font-size="10.5" class="mono">neofetch --profile</text>
+  </g>
+
+  <!-- Right neofetch info -->
+  <g transform="translate(242, 42)" font-size="13.5" class="mono">
+    <text x="0" y="0">
+      <tspan class="p" font-weight="700">she1kah</tspan><tspan class="m">@</tspan><tspan class="c" font-weight="700">sirius-university</tspan>
+    </text>
+    <text x="0" y="16" class="m">─────────────────────────────────────────────────────────</text>
+
+    <text x="0" y="40">
+      <tspan class="k">Role</tspan><tspan class="m">       : </tspan><tspan class="v">AI Engineer &amp; Software Builder (16 y.o.)</tspan>
+    </text>
+    <text x="0" y="64">
+      <tspan class="k">Focus</tspan><tspan class="m">      : </tspan><tspan class="c">AI Agents</tspan><tspan class="m"> · </tspan><tspan class="p">LLM Tooling</tspan><tspan class="m"> · </tspan><tspan class="v">Automation &amp; DevTools</tspan>
+    </text>
+    <text x="0" y="88">
+      <tspan class="k">Building</tspan><tspan class="m">   : </tspan><tspan class="v">Cross-AI Shells · Sandboxes · LLM Bots &amp; Pipelines</tspan>
+    </text>
+    <text x="0" y="112">
+      <tspan class="k">Languages</tspan><tspan class="m">  : </tspan><tspan class="c">Python</tspan><tspan class="m"> · </tspan><tspan class="o">Rust</tspan><tspan class="m"> (learning) · </tspan><tspan class="v">JS / TS (Electron + React)</tspan>
+    </text>
+    <text x="0" y="136">
+      <tspan class="k">Env / OS</tspan><tspan class="m">   : </tspan><tspan class="v">macOS · Linux · Docker · Local LLMs</tspan>
+    </text>
+    <text x="0" y="160">
+      <tspan class="k">Motto</tspan><tspan class="m">      : </tspan><tspan class="g">"I write anything."</tspan>
+    </text>
+
+    <!-- Terminal Color Swatches -->
+    <g transform="translate(0, 178)">
+      <rect x="0"   y="0" width="24" height="14" rx="3" fill="#161b22" stroke="#30363d"/>
+      <rect x="30"  y="0" width="24" height="14" rx="3" fill="#f7768e"/>
+      <rect x="60"  y="0" width="24" height="14" rx="3" fill="#ff9e64"/>
+      <rect x="90"  y="0" width="24" height="14" rx="3" fill="#e0af68"/>
+      <rect x="120" y="0" width="24" height="14" rx="3" fill="#9ece6a"/>
+      <rect x="150" y="0" width="24" height="14" rx="3" fill="#7dcfff"/>
+      <rect x="180" y="0" width="24" height="14" rx="3" fill="#7aa2f7"/>
+      <rect x="210" y="0" width="24" height="14" rx="3" fill="#bb9af7"/>
+    </g>
+  </g>
+</svg>

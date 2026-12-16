@@ -1,0 +1,22 @@
+<svg width="860" height="72" viewBox="0 0 860 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fGrad" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.25"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect width="860" height="72" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#fClip)">
+    <rect width="860" height="72" fill="#0d1117"/>
+    <path d="M0 32 Q 215 4 430 32 T 860 32 L 860 72 L 0 72 Z" fill="url(#fGrad)"/>
+    <path d="M0 46 Q 215 24 430 46 T 860 46 L 860 72 L 0 72 Z" fill="#161b22" fill-opacity="0.85"/>
+    <text x="430" y="54" text-anchor="middle" fill="#8b949e" font-size="12" class="mono">she1kah // b1t0nese  ·  AI agents, LLM tooling &amp; automation</text>
+  </g>
+  <rect x="0.75" y="0.75" width="858.5" height="70.5" rx="12" stroke="#30363d" stroke-width="1.2"/>
+</svg>
